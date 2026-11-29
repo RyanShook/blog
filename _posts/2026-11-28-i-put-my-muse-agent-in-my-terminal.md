@@ -13,7 +13,7 @@ tags:
 author: Ryan Shook
 image:
   path: /assets/img/muse-cli-bridge-terminal.jpg
-  alt: Pencil sketch of a desktop terminal with a speech bubble on its screen, plugged into a small robot head - a personal AI agent brought into the CLI
+  alt: Pencil sketch of the Muse avatar, a rounded teal square character with dot eyes and stick arms and legs, cabled to a keyboard
 ---
 
 Muse is my personal agent. It lives at muse.ai, it knows my context, it remembers what I am working on, and I talk to it all day. But my actual work does not happen in a chat window. It happens in a terminal and in an editor, in real projects, with real files.
