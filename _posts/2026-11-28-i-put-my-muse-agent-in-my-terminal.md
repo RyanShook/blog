@@ -16,13 +16,15 @@ image:
   alt: Pencil sketch of the Muse avatar, a rounded teal square character with dot eyes and stick arms and legs, cabled to a keyboard
 ---
 
+[muse-cli-bridge](https://github.com/RyanShook/muse-cli-bridge) is a small bridge that puts my own personal Muse agent, the one from muse.ai, with its memory and context, in my terminal, inside a complete harness: a tool loop, context loaded from my project, and permission gates I control, in the harness I prefer (OpenCode, Goose, Pi, or Aider). In short: it's Muse in your terminal leveraging the harness you prefer. The agent can do real work on my computer through that harness, not just chat.
+
+> **Unofficial project:** muse-cli-bridge is not affiliated with, endorsed by, or supported by Meta. Muse is a product of Meta. This bridge is an independent community tool, and it depends on unofficial interfaces that may break at any time.
+
 Muse is my personal agent. It lives at muse.ai, it knows my context, it remembers what I am working on, and I talk to it all day. But my actual work does not happen in a chat window. It happens in a terminal and in an editor, in real projects, with real files.
 
 That gap bugged me. I could chat with my agent about the work, or I could work in my terminal with tools that knew nothing about me. I wanted both at once: my Muse personal assistant in the CLI, with tool calling and full context, working in the harness I prefer.
 
-So I built the piece that was missing. It is called [muse-cli-bridge](https://github.com/RyanShook/muse-cli-bridge), and it is open source.
-
-> **Unofficial project:** muse-cli-bridge is not affiliated with, endorsed by, or supported by Meta. Muse is a product of Meta. This bridge is an independent community tool, and it depends on unofficial interfaces that may break at any time.
+So I built the piece that was missing.
 
 ## This is not Muse
 
