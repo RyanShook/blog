@@ -83,6 +83,8 @@ author: ryan
 Your post content in Markdown...
 ```
 
+**Image alt text rule:** Alt text exists only as the `alt` attribute in the markup, for accessibility and SEO. It is never rendered as visible text or a caption under a photo. If a caption is wanted, write it as separate text in the post body.
+
 ## File Structure
 
 ```
