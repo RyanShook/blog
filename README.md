@@ -1,3 +1,9 @@
+> [!WARNING]
+> **This repository is deprecated.** The blog moved, with its full history, to the
+> [`blog/` folder of `RyanShook/ryanshook.github.io`](https://github.com/RyanShook/ryanshook.github.io/tree/master/blog).
+> Make all changes there. This copy no longer publishes. The blog address is still
+> [ryanshook.org/blog](https://ryanshook.org/blog).
+
 # Ryan Shook's Blog
 
 A modern, professional blog built with Jekyll, Chirpy theme, and Sveltia CMS. Hosted for free on GitHub Pages with a clean content management interface.
