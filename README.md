@@ -1,3 +1,5 @@
+> The blog is moving to the [`blog/` folder of `RyanShook/ryanshook.github.io`](https://github.com/RyanShook/ryanshook.github.io/tree/master/blog). Make new changes there.
+
 # Ryan Shook's Blog
 
 A modern, professional blog built with Jekyll, Chirpy theme, and Sveltia CMS. Hosted for free on GitHub Pages with a clean content management interface.
