@@ -52,6 +52,10 @@ jobs:
           path: "_site${{ steps.pages.outputs.base_path }}"
 
   deploy:
+    # Pull requests only check the build. The github-pages environment
+    # allows deployments from main only, so a deploy job on a pull
+    # request branch fails before it starts.
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
